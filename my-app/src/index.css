@@ -1,0 +1,2 @@
+/* Remove Tailwind directives if not using Tailwind CSS */
+@import "tailwindcss";
